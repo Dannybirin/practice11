@@ -1,0 +1,535 @@
+    1  ssh -T git@github.com
+    2  mkdir ca1test
+    3  cd ca1test
+    4  nano hello.txt
+    5  git init -b main
+    6  git add hello.txt
+    7  git commit -m "hello"
+    8  git remote add origin git@github.com:Dannybirin/myca.git
+    9  git push -u origin main
+   10  git pull
+   11  git push -u origin main
+   12  git push
+   13  git clone git@github.com:dannydgr88/x00157014.git
+   14  git clone git@github.com:Dannybirin/myca.git
+   15  ls
+   16  mv x00157014/count1.sh myca
+   17  cd myca
+   18  ls
+   19  cd ..
+   20  cd x00157014
+   21  ls
+   22  cd ..
+   23  cd my ca
+   24  cd myca
+   25  git status
+   26  git add count1.sh
+   27  git commit -m "added count1.sh"
+   28  git push
+   29  cd ../x00157014
+   30  git status
+   31  git pull
+   32  git status
+   33  git push
+   34  git pull
+   35  git status
+   36  git commit -m "deleted"
+   37  git rm count1.sh
+   38  git pull
+   39  git push
+   40  git status
+   41  git commit -m "deleted"
+   42  git push
+   43  ls
+   44  git checkout main
+   45  git pull origin main
+   46  git checkout -b CR201
+   47  ls
+   48  nano count2.sh
+   49  git add count2.sh
+   50  git commit -m "count2.sh edit on CR201 branch"
+   51  git push -u origin CR201
+   52  git checkout main
+   53  git pull origin main
+   54  git checkout -b CR202
+   55  nano count2.sh
+   56  git add count2.sh
+   57  git commit -m "count2.sh edit from CR202"
+   58  git push -u origin CR202
+   59  git checkout main
+   60  git pull origin main
+   61  git checkout -b CR203
+   62  nano count2.sh
+   63  git add count2.sh
+   64  git commit -m "count2.sh edit from CR203"
+   65  git push -u origin CR203
+   66  git checkout main
+   67  git pull origin main
+   68  git commit -m "sub issue 1 fixed, fixes #5"
+   69  git push origin main
+   70  git checkout main
+   71  git commit -m "sub issue 1 fixed, fixes #5"
+   72  git checkout main
+   73  git commit -m "sub issue 1 fixed, fixes #5"
+   74  git log --oneline 3
+   75  git log --oneline -3
+   76  ls
+   77  nano count2.sh
+   78  git commit -m "sub issue 1 fixed, fixes #5"
+   79  git add count2.sh
+   80  git commit -m "sub issue 1 fixed, fixes #5"
+   81  git push origin main
+   82  cd ../myca
+   83  git log --oneline
+   84  gut pull origin main
+   85  git pull origin main
+   86  git checkout main
+   87  git checkout main firstcommitv1.0 70ed -m "First commit 1.0"
+   88  git tag -a firstcommitv1.0 70ed -m "First commit 1.0"
+   89  git tag 
+   90  git show firstcommitv1.0
+   91  git push origin --tags
+   92  ssh -T git@github.com
+   93  git push origin --tags
+   94  git remote -v
+   95  git config core.sshCommand
+   96  git push origin firstcommitv1.0
+   97  git fetch --tags
+   98  git remote -v
+   99  git remote add caremote git@github.com:dannydgr88/x00157014.git
+  100  git push caremote main
+  101  git pull
+  102  git push caremote main
+  103  git remote -v
+  104  cd ../x00157014
+  105  ls
+  106  git branch -a
+  107  cat count2.sh
+  108  cd ../myca
+  109  ls
+  110  git branch -a
+  111  git tags
+  112  git tag
+  113  cat count1.sh
+  114  rm -rf ~/ca1test/.git
+  115  cd ~
+  116  mkdir ca1test2
+  117  cd catest2
+  118  cd ca1test2
+  119  mkdir anotherfolder
+  120  cd anotherfolder
+  121  nano hello.txt
+  122  git init -b main
+  123  git add hello.txt
+  124  git commit -m "inital commit"
+  125  git push -u origin main
+  126  git push -u main
+  127  git remote add origin git@github.com/dannybirin/catest3.git
+  128  git push -u origin main
+  129  git remote add origin git@github.com:dannybirin/catest3.git
+  130  git push -u origin main
+  131  git remote set-url origin git@github.com:dannybirin/catest3.git
+  132  git push -u origin main
+  133  cd ..
+  134  git clone git@github.com:dannydgr88/x00157014.git
+  135  l;s
+  136  ls
+  137  ssh -T git@github.com
+  138  ls
+  139  mkdir castudy
+  140  cd castudy
+  141  nano hello.txt
+  142  ls
+  143  rm hello.txt
+  144  ls
+  145  bash hello.sh
+  146  nano hello.sh
+  147  bash hello.sh
+  148  git add hello.sh
+  149  git init -b main
+  150  git add hello.sh
+  151  git reset --hard origin/main
+  152  cd ..
+  153  rmdir castudy
+  154  ls
+  155  cd castudy
+  156  ls
+  157  cp hello.sh ~
+  158  rm hello.sh
+  159  cd ..
+  160  rmdir castudy
+  161  cd castudy
+  162  ls
+  163  cd ..
+  164  rmdir castudy
+  165  cd castudy
+  166  git status
+  167  cd ..
+  168  rm -r castudy
+  169  ls
+  170  mkdir castudy
+  171  ls
+  172  mv hello.sh castudy
+  173  ls
+  174  cd castudy
+  175  ls
+  176  mkdir test1
+  177  cd test1
+  178  git init -b main
+  179  git add hello.sh
+  180  cd ..
+  181  ls
+  182  mv hello.sh test1
+  183  cd test1
+  184  git init -b main
+  185  git add hello.sh
+  186  git commit -m "first version"
+  187  git push -u origin main
+  188  git remote add origin git@github.com:Dannybirin/castudy1.git
+  189  git push -u origin main
+  190  nano hello.sh
+  191  git add hello.sh
+  192  git commit -m "second version"
+  193  git push 
+  194  cd ..
+  195  mkdir test2
+  196  cd test2
+  197  git init
+  198  git pull https://github.com/Dannybirin/castudy1
+  199  ls
+  200  nano hello.sh
+  201  git add hello.sh
+  202  git commit -m "third version"
+  203  git push
+  204  git branch -M main
+  205  git remote add origin git@github.com:Dannybirin/castudy1.git
+  206  git push -u origin main
+  207  git log --oneline
+  208  git tag -a v1tag 7807 -m "v1 tag"
+  209  git tag
+  210  git tag -a v2tag bb22 -m "v2 tag"
+  211  git tag -a v3tag af3b -m "v3 tag"
+  212  git tag
+  213  git show v1tag
+  214  git push origin --tags
+  215  git log
+  216  cd ..
+  217  mkdir week2taf
+  218  rmdir week2taf
+  219  mkdir weeek2tag
+  220  cd week2tag
+  221  cd weeek2tag
+  222  git fetch --tags
+  223  git init -b main
+  224  git remote add origin git@github.com:Dannybirin/castudy1.git
+  225  git fetch --tags
+  226  git fetch origin v1tag
+  227  git checkout -b tag-test v1tag
+  228  ls
+  229  nano hello.sh
+  230  git add hello.sh
+  231  git commit -m "tag test commit"
+  232  git push -u origin tag-test
+  233  cd ..
+  234  ls
+  235  git status
+  236  cd test12
+  237  cd test1
+  238  git status
+  239  cd ..
+  240  git clone git@github.com:dannybirin/castudy1.git
+  241  ls
+  242  cd castudy1
+  243  ls
+  244  git checkout main
+  245  git pull origin main
+  246  git checkout -b CR101
+  247  nano cr101.sh
+  248  git add cr101.sh
+  249  git commit -m "cr101 first commit"
+  250  git push -u origin CR101
+  251  git checkout main
+  252  git checkout -b CR102
+  253  nano cr102.sh
+  254  git add cr102.sh
+  255  git commit -m "cr102 first commit"
+  256  git push -u origin CR102
+  257  git checkout main
+  258  git pull origin main
+  259  git merge origin/CR101
+  260  git push origin main
+  261  git merge origin/CR102
+  262  git pull origin main
+  263  git merge origin/CR102
+  264  git push origin main
+  265  ssh -T git@github.com
+  266  ls
+  267  clr
+  268  clear
+  269  ssh -T git@github.com
+  270  gh auth status
+  271  git config --global user.name
+  272  git config --global user.email
+  273  ls
+  274  git clone git@github.com:pearse1104/CA1-CLOUD.git
+  275  ls
+  276  cd CA1-CLOUD
+  277  ls
+  278  bash user.sh
+  279  ls
+  280  cd ~
+  281  git clone git@github.com:Dannybirin/devopsCA1cloud.git
+  282  ls
+  283  git push -u origin main
+  284  cp CA1-CLOUD/user.sh devopsCA1cloud/
+  285  cp CA1-CLOUD/myID.txt devopsCA1cloud/
+  286  cd devopsCA1cloud
+  287  ls
+  288  git status
+  289  git add myID.txt
+  290  git commit -m "added myID.txt"
+  291  git push -u origin main
+  292  git add user.sh
+  293  git commit -m "added user.sh"
+  294  git push -u origin main
+  295  cd ~
+  296  ls
+  297  cd x00157014
+  298  cd X00157014
+  299  ls
+  300  cat hello.txt
+  301  git status
+  302  d ..
+  303  cd ..
+  304  git clone git@github.com:pearse1104/X00157014.git
+  305  rmdir -r x00157014
+  306  cd X00157014
+  307  cd ..
+  308  cd devopsCA1cloud
+  309  ls
+  310  cd ..
+  311  cd X00157014
+  312  cp devopsCA1cloud/user.sh X00157014/
+  313  cp ../devopsCA1cloud/user.sh X00157014/
+  314  rmdir x00157014
+  315  rmdir X00157014
+  316  CD ..
+  317  cd ..
+  318  rmdir X00157014
+  319  ls
+  320  cp devopsCA1cloud/user.sh X00157014
+  321  cd X00157014
+  322  ls
+  323  bash user.sh
+  324  git add user.sh
+  325  git commit -m "user.sh commit"
+  326  git push -u origin main
+  327  git add myID.txt
+  328  git commit -m "myID.txt commit"
+  329  git push -u origin main
+  330  git checkout main
+  331  git pull origin main
+  332  git checkout -b myCloudBranch
+  333  nano myID.txt
+  334  git add myID.txt
+  335  git commit -m "Second Version"
+  336  git push -u origin myCloudBranch
+  337  git checkout main
+  338  git pull origin main
+  339  git merge origin/myCloudBranch
+  340  git push origin main
+  341  history > history.txt
+  342  git checkout main
+  343  git add history.txt
+  344  git commit -m "History log"
+  345  git push -u origin main
+  346  mkdir pve-ca2
+  347  cd pve-ca2
+  348  nano ca2
+  349  nano windows
+  350  nano dhcp
+  351  nano dns
+  352  nano truenas
+  353  nano ubuntuserver..enp0s3
+  354  nano sshfirewall
+  355  nano chrony
+  356  ls
+  357  cat windows
+  358  cat dhcp
+  359  cat dns
+  360  ls
+  361  cd pve-ca2
+  362  ls
+  363  cat chrony
+  364  ls
+  365  cat dhcp
+  366  ls
+  367  cat dns
+  368  ls
+  369  cat sshfirewall
+  370  ls
+  371  cat truenas
+  372  cat ubuntuserver..enp0s3
+  373  ls
+  374  cat windows
+  375  ssh -T git@github.com
+  376  cd |
+  377  cd ~
+  378  clr
+  379  clear
+  380  gh repo create lab9 --public
+  381  git clone git@github.com:Dannybirin/lab9.git
+  382  cd lab9
+  383  gh label create EPIC --color 1f439f
+  384  gh issue create --title "do lab9" --label EPIC --assignee "@me" --body "lab9 epic"
+  385  gh issue create --title "create validate-data script"  --label enhancement --assignee "@me" --body "bash script"
+  386  gh issue create --title "create yaml test script" --label enhancement --assignee "@me" --body "github action"
+  387  nano validate-data.sh
+  388  bash validate-data.sh "pearse mccarthy" "0831122334"
+  389  bash validate-data.sh "pearse mccarthy" "08311223344"
+  390  bash validate-data.sh "pearseT mccarthy" "0831122334"
+  391  nano validate-data.sh
+  392  mkdir -p .github/workflows
+  393  nano .github/workflows/basictests.yaml
+  394  git as
+  395  git add validate-data.sh 
+  396  nano .github/workflows/basictests.yaml
+  397  git add .github/workflows/basictests.yaml
+  398  git commit -m "add script and action, fixes #2, fixes #3"
+  399  git push origin main
+  400  git mv .github/workflows/basictests.yaml .github/workflows/basictests.yml
+  401  git commit -m "rename to basictests.yml"
+  402  git push origin main
+  403  gh issue create --title "create lab9 project" --label enhancement --
+  404  gh issue edit 4 --add-assignee "@me"
+  405  gh issue close 4
+  406  gh issue create --title "create test branch" --label enhancement --assignee "@me" --body "test branch"
+  407  git checkout -b test
+  408  nano validate-data.sh
+  409  git add validate-data.sh
+  410  git commit -m "name max 20"
+  411  git push -u origin test
+  412  nano .github/workflows/basictests.yaml
+  413  nano .github/workflows/basictests.yml
+  414  git add .github/workflows/basictests.yml
+  415  git commit -m "run action on test branch, fixes #5"
+  416  git push
+  417  history > history.txt
+  418  nano history.txt
+  419  git add history.txt
+  420  git comit -m "add history"
+  421  git commit -m "add history"
+  422  git push
+  423  git checkout main
+  424  git pull origin main
+  425  git merge test
+  426  git push origin main
+  427  gh issue close 1
+  428  ls
+  429  tar xvf doc.tar
+  430  ls
+  431  cd docker-bash
+  432  ld
+  433  ls
+  434  cat dockerfile
+  435  docker build -t bash .
+  436  docker run -t bash
+  437  cd ../docker-your-bash
+  438  cp ../docker-bash/dockerfile .
+  439  ls
+  440  nano dockerfile
+  441  docker build -t ur-bash .
+  442  nano dockerfile
+  443  docker build -t ur-bash .
+  444  docker run -t ur-bash
+  445  docker images
+  446  cd ../docker-py2test
+  447  docker build -t py2test .
+  448  docker run -t py2test
+  449  cd ../docker-py3test
+  450  cp ../docker-py2test/dockerfile .
+  451  nano dockerfile
+  452  docker build -t py3test .
+  453  docker run -t py3test
+  454  docker ps -a
+  455  docker images
+  456  cd .
+  457  cd ..
+  458  docker run -it ubuntu bash
+  459  docker ps -a
+  460  docker start 4849
+  461  docker exec -it 4849 bash
+  462  cd ~
+  463  git clone git@github.com:Dannybirin/lab11.git
+  464  cd lab11
+  465  nano index.html
+  466  mkdir -p .github/workflows
+  467  nano .github/workflows/cicd.yml
+  468  git add index.html .github/workflows/cicd.yml
+  469  git commit -m "cicd v1"
+  470  git push origin main
+  471  nano index.html
+  472  git add index.html
+  473  git commit -m "cicd v2"
+  474  git push origin main
+  475  nano index.html
+  476  git add index.html
+  477  git commit -m "cicd v3"
+  478  git push origin main
+  479  nano .github/workflows/bash-ci.yml
+  480  git add .github/workflows/bash-ci.yml
+  481  git commit -m "add bash ci"
+  482  git push origin main
+  483  nano hello.sh
+  484  git add hello.sh
+  485  git commit -m "bash file v1"
+  486  git push origin main
+  487  nano hello.sh
+  488  git add hello.sh
+  489  git commit -m "bash file v2"
+  490  git push origin main
+  491  nano index.html
+  492  git add index.html
+  493  git commit -m "html change"
+  494  git push origin main
+  495  nano index.html#
+  496  nano index.html
+  497  nano hello.sh
+  498  git add index.html hello.sh
+  499  git commit -m "edit both test"
+  500  git push origin main
+  501  ssh -T  git@github.com
+  502  gh repo create practice11 --public --clone
+  503  ls
+  504  cd practice11
+  505  cd ~/lab11/index.html ~/lab11/hello.sh .
+  506  cp ~/lab11/index.html ~/lab11/hello.sh .
+  507  mkdir -p .github/workflows
+  508  cp ~/lab11/.github/workflows/*.yml .github/workflows/
+  509  ls
+  510  LS -A
+  511  ls -a
+  512  ls .github/workflwos
+  513  ls .github/workflows
+  514  nano .github/workflows/cicd.yml
+  515  nano .github/workflows/bash-ci.yml
+  516  nano hello.sh
+  517  nano .github/workflows/cicd.yml
+  518  nano .github/workflows/bash-ci.yml
+  519  git checkout -b BASH-CI
+  520  git add .
+  521  git commit -m "bash ci"
+  522  git push -u origin BASH-CI
+  523  git checkout -b main
+  524  git push -u origin main
+  525  git checkout main
+  526  nano index.hmtl
+  527  ls
+  528  nano index.hmtl
+  529  nano index.html
+  530  git add index.html
+  531  git commit -m "html change"
+  532  git push origin main
+  533  whoami
+  534  whoami > Me.txt
+  535  history > History.txt
