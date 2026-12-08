@@ -1,0 +1,18 @@
+name: Bash CI
+on:
+  push:
+    branches:
+      - BASH-CI
+    paths:
+      - '**.sh'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  bash-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Shellcheck
+        run: shellcheck *.sh
